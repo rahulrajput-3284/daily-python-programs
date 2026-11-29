@@ -1,4 +1,4 @@
 def student(**kwargs):
     print(kwargs)
 
-student(name="Rahul", age=21, course="BCA")
+student(name="Rahul", age=21, course="BCA") 
