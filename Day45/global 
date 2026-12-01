@@ -5,4 +5,4 @@ def change():
     x = 20
 
 change()
-print(x) 
+print(x)
