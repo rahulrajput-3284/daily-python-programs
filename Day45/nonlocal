@@ -8,4 +8,4 @@ def outer():
     inner()
     print(x)
 
-outer()
+outer() 
