@@ -4,4 +4,4 @@ def numbers():
     yield 3
 
 for num in numbers():
-    print(num)
+    print(num) 
