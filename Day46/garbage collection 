@@ -1,0 +1,6 @@
+import gc
+
+a = [10, 20, 30]
+del a
+
+gc.collect()
