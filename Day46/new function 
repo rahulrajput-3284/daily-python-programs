@@ -4,4 +4,4 @@ def func(x=[]):
 
 print(func())
 print(func())
-print(func())
+print(func()) 
