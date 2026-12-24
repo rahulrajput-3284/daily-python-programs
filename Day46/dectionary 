@@ -3,4 +3,4 @@ data = {"a": 10, "b": 20, "c": 30}
 result = {key: value for key, value in data.items()
           if value > 10}
 
-print(result) 
+print(result)
