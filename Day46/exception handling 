@@ -1,0 +1,10 @@
+try:
+    print("A")
+    raise ValueError
+    print("B")
+
+except ValueError:
+    print("C")
+
+finally:
+    print("D")
