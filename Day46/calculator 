@@ -1,0 +1,4 @@
+def calculate(a, b=5, *args, **kwargs):
+    print(a, b, args, kwargs)
+
+calculate(10, 20, 30, 40, name="Rahul")
