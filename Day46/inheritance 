@@ -8,4 +8,4 @@ class B(A):
         super().show()
 
 obj = B()
-obj.show()
+obj.show() 
