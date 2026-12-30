@@ -9,5 +9,5 @@ class B:
 class C(A, B):
     pass
 
-obj = C()
+obj = C() 
 obj.show()
