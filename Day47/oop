@@ -7,4 +7,4 @@ class B(A):
         self.value = 20
 
 obj = B()
-print(obj.value)
+print(obj.value) 
