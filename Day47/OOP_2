@@ -9,4 +9,4 @@ obj.x = 20
 
 print(A.x)    # 10
 print(B.x)    # 10
-print(obj.x)  # 20
+print(obj.x)  # 20 
